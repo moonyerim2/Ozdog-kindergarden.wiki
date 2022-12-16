@@ -10,5 +10,5 @@
 
 예시)
 
-`feat/15` <br>
-`bug/13`
+`feat/popup` <br>
+`bug/popup_not_open`
